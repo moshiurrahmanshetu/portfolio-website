@@ -22,7 +22,7 @@ const projects = projectsData.map((p) => ({
   githubUrl: p.githubUrl,
 }));
 
-const ProjectCard = memo(function ProjectCard({
+export const ProjectCard = memo(function ProjectCard({
   project,
   index,
 }: {

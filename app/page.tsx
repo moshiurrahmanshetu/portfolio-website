@@ -8,27 +8,10 @@ import DeveloperHero from "@/components/demos/DeveloperHero";
 import MinimalHero from "@/components/demos/MinimalHero";
 import CreativeHero from "@/components/demos/CreativeHero";
 import Testimonials from "@/components/Testimonials";
+import { ProjectCard } from "@/components/Projects";
+import { projects } from "@/lib/projects-data";
 
-const featuredProjects = [
-  {
-    id: 1,
-    title: "E-Commerce Platform",
-    category: "Laravel",
-    description: "Full-featured online store with payment integration",
-  },
-  {
-    id: 2,
-    title: "Task Management App",
-    category: "Next.js",
-    description: "Collaborative project management tool",
-  },
-  {
-    id: 3,
-    title: "Blog CMS",
-    category: "Full Stack",
-    description: "Content management with markdown editor",
-  },
-];
+
 
 export default function Home() {
   const { demo } = useDemo();
@@ -115,28 +98,25 @@ export default function Home() {
             </h2>
           </motion.div>
 
-          <div className="grid md:grid-cols-3 gap-6">
-            {featuredProjects.map((project, index) => (
-              <motion.div
-                key={project.id}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: index * 0.1 }}
-                whileHover={{ y: -5 }}
-                className={`group border rounded-xl p-6 transition-all duration-300 ${getCardStyles()}`}
-              >
-                <div className={`h-32 rounded-lg mb-4 flex items-center justify-center ${demo === "minimal" ? "bg-slate-100" : demo === "creative" ? "bg-gradient-to-br from-purple-500/20 to-pink-500/20" : "bg-gradient-to-br from-amber-500/20 to-emerald-500/20"}`}>
-                  <span className="text-4xl opacity-50">💼</span>
-                </div>
-                <span className={`text-xs font-medium uppercase tracking-wider ${demo === "minimal" ? "text-blue-600" : demo === "creative" ? "text-purple-400" : "text-amber-400"}`}>
-                  {project.category}
-                </span>
-                <h3 className={`text-xl font-semibold mt-2 mb-2 ${getTextColor()}`}>{project.title}</h3>
-                <p className={`text-sm ${getMutedTextColor()}`}>{project.description}</p>
-              </motion.div>
-            ))}
-          </div>
+         <motion.div layout className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+  {projects.slice(0, 3).map((project, index) => (
+    <ProjectCard
+      key={project.id}
+      project={{
+        id: project.id,
+        slug: project.slug,
+        title: project.title,
+        description: project.shortDescription,
+        image: project.image,
+        tech: project.tech,
+        category: project.category,
+        liveUrl: project.liveUrl,
+        githubUrl: project.githubUrl,
+      }}
+      index={index}
+    />
+  ))}
+</motion.div>
 
           <div className="text-center mt-10">
             <Link href="/projects">
