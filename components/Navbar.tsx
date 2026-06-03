@@ -101,42 +101,7 @@ export default function Navbar() {
             })}
 
             {/* Theme Toggle */}
-            <motion.button
-              variants={slideInLeft}
-              onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
-              className="ml-4 p-2 rounded-lg bg-muted hover:bg-muted/80 transition-colors"
-              whileHover={{ scale: 1.05, rotate: 15 }}
-              whileTap={{ scale: 0.95 }}
-              aria-label="Toggle theme"
-            >
-              <div className="w-[18px] h-[18px]">
-                {mounted && (
-                  <AnimatePresence mode="wait" initial={false}>
-                    {theme === "dark" ? (
-                      <motion.div
-                        key="sun"
-                        initial={{ y: -20, opacity: 0 }}
-                        animate={{ y: 0, opacity: 1 }}
-                        exit={{ y: 20, opacity: 0 }}
-                        transition={{ duration: 0.2 }}
-                      >
-                        <Sun size={18} className="text-primary" />
-                      </motion.div>
-                    ) : (
-                      <motion.div
-                        key="moon"
-                        initial={{ y: -20, opacity: 0 }}
-                        animate={{ y: 0, opacity: 1 }}
-                        exit={{ y: 20, opacity: 0 }}
-                        transition={{ duration: 0.2 }}
-                      >
-                        <Moon size={18} className="text-primary" />
-                      </motion.div>
-                    )}
-                  </AnimatePresence>
-                )}
-              </div>
-            </motion.button>
+            
           </motion.div>
 
           {/* Mobile Menu Button */}
