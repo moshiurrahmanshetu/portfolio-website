@@ -26,7 +26,7 @@ export default function MinimalHero() {
             transition={{ duration: 0.5, delay: 0.1 }}
             className="text-5xl sm:text-6xl lg:text-7xl font-light tracking-tight text-slate-900 mb-8"
           >
-            Alex Reed
+            Moshiur Rahman
           </motion.h1>
 
           {/* Description */}

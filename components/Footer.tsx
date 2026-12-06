@@ -20,7 +20,7 @@ export default function Footer() {
           {/* Logo & Copyright */}
           <div className="text-center md:text-left">
             <a href="#home" className="text-xl font-bold text-gradient">
-              ALEX REED
+              Moshiur Rahman
             </a>
             <p className="mt-2 text-sm text-muted-foreground">
               &copy; {currentYear} All rights reserved.

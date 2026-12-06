@@ -5,7 +5,7 @@ import { User, Mail, MapPin, Calendar, Briefcase, Code2, Users, CheckCircle } fr
 import { fadeInUp, staggerContainer } from "@/lib/animations";
 
 const personalInfo = [
-  { icon: User, label: "Name", value: "Alex Reed" },
+  { icon: User, label: "Name", value: "Moshiur Rahman" },
   { icon: Mail, label: "Email", value: "info@example.com" },
   { icon: MapPin, label: "Location", value: " London, UK" },
   { icon: Calendar, label: "Experience", value: "5+ Years" },
@@ -55,7 +55,7 @@ export default function About() {
               <h3 className="text-2xl font-bold mb-6">Short Bio</h3>
               <div className="space-y-4 text-muted-foreground leading-relaxed">
                 <p>
-                  Hello! I&apos;m Alex Reed, a Full Stack Developer with a passion for building robust
+                  Hello! I&apos;m Moshiur Rahman, a Full Stack Developer with a passion for building robust
                   and scalable web applications. I specialize in Laravel and Next.js,
                   combining backend power with modern frontend experiences.
                 </p>

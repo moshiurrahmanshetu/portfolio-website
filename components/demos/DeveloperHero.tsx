@@ -7,7 +7,7 @@ import Link from "next/link";
 
 const codeLines = [
   { line: 1, content: "const developer = {", indent: 0 },
-  { line: 2, content: "name: 'Alex Reed',", indent: 1, highlight: true },
+  { line: 2, content: "name: 'Moshiur Rahman',", indent: 1, highlight: true },
   { line: 3, content: "role: 'Full Stack Developer',", indent: 1 },
   { line: 4, content: "stack: ['Laravel', 'Next.js'],", indent: 1, highlight: true },
   { line: 5, content: "available: true,", indent: 1 },

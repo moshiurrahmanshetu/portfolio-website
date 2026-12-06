@@ -65,7 +65,7 @@ export default function CreativeHero() {
             {/* Name with Gradient */}
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold mb-6">
               <span className="bg-gradient-to-r from-white via-pink-200 to-purple-200 bg-clip-text text-transparent">
-                Alex Reed
+                Moshiur Rahman
               </span>
             </h1>
 
@@ -154,7 +154,7 @@ export default function CreativeHero() {
                     </div>
                   </motion.div>
 
-                  <h3 className="text-2xl font-bold text-white mb-2">Alex Reed</h3>
+                  <h3 className="text-2xl font-bold text-white mb-2">Moshiur Rahman</h3>
                   <p className="text-white/60">Full Stack Developer</p>
                 </div>
 
