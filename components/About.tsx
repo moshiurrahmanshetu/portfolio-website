@@ -6,8 +6,8 @@ import { fadeInUp, staggerContainer } from "@/lib/animations";
 
 const personalInfo = [
   { icon: User, label: "Name", value: "Moshiur Rahman" },
-  { icon: Mail, label: "Email", value: "info@example.com" },
-  { icon: MapPin, label: "Location", value: " London, UK" },
+  { icon: Mail, label: "Email", value: "shetumoshiurrahman@gmail.com" },
+  { icon: MapPin, label: "Location", value: " Dhaka, Bangladesh" },
   { icon: Calendar, label: "Experience", value: "5+ Years" },
 ];
 
@@ -36,7 +36,7 @@ export default function About() {
             Know Who <span className="text-gradient">I Am</span>
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            A passionate developer dedicated to creating impactful digital experiences
+            A Full Stack Developer and Graphic Designer combining technical expertise with creativity to build practical and user-friendly digital solutions.
           </p>
         </motion.div>
 
@@ -55,20 +55,19 @@ export default function About() {
               <h3 className="text-2xl font-bold mb-6">Short Bio</h3>
               <div className="space-y-4 text-muted-foreground leading-relaxed">
                 <p>
-                  Hello! I&apos;m Moshiur Rahman, a Full Stack Developer with a passion for building robust
-                  and scalable web applications. I specialize in Laravel and Next.js,
-                  combining backend power with modern frontend experiences.
+                  Hello! I'm Moshiur Rahman, a Full Stack Developer and Professional Graphic Designer from Bangladesh. I specialize in building dynamic, scalable, and user-friendly web applications using PHP, Laravel, JavaScript, React, and Next.js.
                 </p>
                 <p>
-                  My journey in web development started 5 years ago, and since then,
-                  I&apos;ve had the privilege of working with diverse clients from startups
-                  to established enterprises, helping them bring their digital visions to life.
+                  With over 5+ years of experience in web development and 7+ years of experience in graphic design, I have worked on various projects, including e-commerce platforms, business management systems, inventory solutions, and educational platforms.
                 </p>
                 <p>
-                  I believe in writing clean, maintainable code and staying up-to-date
-                  with the latest technologies. When I&apos;m not coding, you&apos;ll find me
-                  exploring new frameworks, contributing to open-source projects, or
-                  mentoring aspiring developers.
+                  My development approach focuses on clean code, performance optimization, responsive interfaces, and efficient database management. I enjoy understanding business requirements and transforming ideas into functional digital products.
+                </p>
+                <p>
+                  Alongside software development, I have a strong background in visual communication, branding, UI design, and creative problem-solving. I also have an interest in Artificial Intelligence, Deep Learning, and emerging technologies.
+                </p>
+                <p>
+                  I believe in continuous learning, creative thinking, and building solutions that deliver real value.
                 </p>
               </div>
 
@@ -76,7 +75,7 @@ export default function About() {
               <div className="mt-8 pt-8 border-t border-border">
                 <h4 className="font-semibold mb-4">Highlights</h4>
                 <div className="flex flex-wrap gap-3">
-                  {["Problem Solver", "Team Player", "Fast Learner", "Detail Oriented"].map(
+                  {["Creative Thinker", "Problem Solver", "Team Player", "Fast Learner", "Detail Oriented"].map(
                     (trait) => (
                       <span
                         key={trait}

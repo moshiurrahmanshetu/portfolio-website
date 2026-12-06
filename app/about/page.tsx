@@ -30,8 +30,7 @@ export default function AboutPage() {
               About <span className="text-gradient">Me</span>
             </h1>
             <p className="text-lg text-muted-foreground">
-              Passionate developer with a love for creating impactful digital experiences.
-              Here&apos;s my story, skills, and journey so far.
+              A developer and creative thinker passionate about building modern web applications, solving real-world problems, and creating meaningful digital experiences. Here's my story, skills, and professional journey.
             </p>
           </motion.div>
         </div>
