@@ -150,7 +150,7 @@ export default function CreativeHero() {
                   >
                     <div className="absolute inset-0 rounded-full bg-gradient-to-br from-purple-400 to-pink-400" />
                     <div className="absolute inset-2 rounded-full bg-slate-900 flex items-center justify-center">
-                      <span className="text-4xl font-bold bg-gradient-to-br from-purple-400 to-pink-400 bg-clip-text text-transparent">AR</span>
+                      <span className="text-4xl font-bold bg-gradient-to-br from-purple-400 to-pink-400 bg-clip-text text-transparent"><img src="./public/img/img_moshiur-300.jpg" alt="" /></span>
                     </div>
                   </motion.div>
 
