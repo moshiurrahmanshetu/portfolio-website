@@ -122,7 +122,7 @@ export default function About() {
                       </div>
                       <div style={{ width: "200px" }}>
                         <p className="text-sm text-muted-foreground">{item.label}</p>
-                        <p style={{ position: "relative", display: "block", overflowX: "scroll" }} className="font-medium">
+                        <p className="font-medium">
                           {item.value}
                         </p>
                       </div>
