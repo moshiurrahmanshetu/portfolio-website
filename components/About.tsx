@@ -53,7 +53,7 @@ export default function About() {
               className="bg-card border border-border rounded-2xl p-8 h-full"
             >
               <h3 className="text-2xl font-bold mb-6">Short Bio</h3>
-              <div className="space-y-4 text-muted-foreground leading-relaxed">
+              <div className="space-y-4 text-muted-foreground leading-relaxed" style={{ textAlign: "justify" }}>
                 <p>
                   Hello! I'm Moshiur Rahman, a Full Stack Developer and Professional Graphic Designer from Bangladesh. I specialize in building dynamic, scalable, and user-friendly web applications using PHP, Laravel, JavaScript, React, and Next.js.
                 </p>
