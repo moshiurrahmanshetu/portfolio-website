@@ -4,10 +4,10 @@ import { motion } from "framer-motion";
 import { Github, Linkedin, Twitter, Mail } from "lucide-react";
 
 const socialLinks = [
-  { name: "GitHub", href: "https://github.com", icon: Github },
-  { name: "LinkedIn", href: "https://linkedin.com", icon: Linkedin },
+  { name: "GitHub", href: "https://github.com/moshiurrahmanshetu", icon: Github },
+  { name: "LinkedIn", href: "https://www.linkedin.com/in/moshiur-rahman-shetu/", icon: Linkedin },
   { name: "Twitter", href: "https://twitter.com", icon: Twitter },
-  { name: "Email", href: "mailto:hello@example.com", icon: Mail },
+  { name: "Email", href: "mailto:shetumoshiurrahman@gmail.com", icon: Mail },
 ];
 
 export default function Footer() {
@@ -23,7 +23,7 @@ export default function Footer() {
               Moshiur Rahman
             </a>
             <p className="mt-2 text-sm text-muted-foreground">
-              &copy; {currentYear} All rights reserved.
+              &copy; All rights reserved.
             </p>
           </div>
 

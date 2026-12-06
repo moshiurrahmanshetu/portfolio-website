@@ -25,9 +25,9 @@ const skillCategories = [
     skills: [
       { name: "HTML5", level: 95, icon: FileCode },
       { name: "CSS3", level: 90, icon: Palette },
-      { name: "JavaScript", level: 92, icon: Braces },
-      { name: "React", level: 88, icon: Atom },
-      { name: "Next.js", level: 85, icon: Rocket },
+      { name: "JavaScript", level: 78, icon: Braces },
+      { name: "React", level: 70, icon: Atom },
+      { name: "Next.js", level: 65, icon: Rocket },
     ],
   },
   {
@@ -35,8 +35,8 @@ const skillCategories = [
     icon: Database,
     color: "from-secondary to-emerald-400",
     skills: [
-      { name: "PHP", level: 90, icon: CircleDot },
-      { name: "Laravel", level: 88, icon: Server },
+      { name: "PHP", level: 88, icon: CircleDot },
+      { name: "Laravel", level: 85, icon: Server },
     ],
   },
   {
@@ -45,7 +45,7 @@ const skillCategories = [
     color: "from-blue-500 to-cyan-400",
     skills: [
       { name: "Git", level: 85, icon: GitBranch },
-      { name: "MySQL", level: 82, icon: Table2 },
+      { name: "MySQL", level: 88, icon: Table2 },
     ],
   },
 ];

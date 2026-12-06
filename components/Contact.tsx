@@ -8,9 +8,9 @@ import emailjs from "@emailjs/browser";
 import { toast } from "sonner";
 
 const contactInfo = [
-  { icon: Mail, label: "Email", value: "hello@example.com", href: "mailto:hello@example.com" },
-  { icon: Phone, label: "Phone", value: "+1 (555) 123-4567", href: "tel:+15551234567" },
-  { icon: MapPin, label: "Location", value: "[Your City, Country]", href: "#" },
+  { icon: Mail, label: "Email", value: "shetumoshiurrahman@gmail.com", href: "mailto:shetumoshiurrahman@gmail.com" },
+  { icon: Phone, label: "Phone", value: "+88016-30326858", href: "tel:+88016-30326858" },
+  { icon: MapPin, label: "Location", value: "Dhaka, Bangladesh", href: "#" },
 ];
 
 export default function Contact() {
