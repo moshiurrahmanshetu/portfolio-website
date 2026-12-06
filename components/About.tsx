@@ -12,7 +12,7 @@ const personalInfo = [
 ];
 
 const stats = [
-  { icon: Code2, value: "50+", label: "Projects Completed" },
+  { icon: Code2, value: "20+", label: "Projects Completed" },
   { icon: Briefcase, value: "5+", label: "Years Experience" },
   { icon: Users, value: "30+", label: "Happy Clients" },
 ];
@@ -120,9 +120,11 @@ export default function About() {
                       >
                         <Icon size={20} style={{ color: `hsl(var(--primary))` }} />
                       </div>
-                      <div>
+                      <div style={{ width: "200px" }}>
                         <p className="text-sm text-muted-foreground">{item.label}</p>
-                        <p className="font-medium">{item.value}</p>
+                        <p style={{ position: "relative", display: "block", overflowX: "scroll" }} className="font-medium">
+                          {item.value}
+                        </p>
                       </div>
                     </div>
                   );
