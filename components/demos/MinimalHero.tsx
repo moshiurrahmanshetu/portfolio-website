@@ -75,7 +75,7 @@ export default function MinimalHero() {
                 <div className="text-sm text-slate-500 mt-1">Years Experience</div>
               </div>
               <div>
-                <div className="text-3xl font-light text-slate-900">50+</div>
+                <div className="text-3xl font-light text-slate-900">30+</div>
                 <div className="text-sm text-slate-500 mt-1">Projects Done</div>
               </div>
               <div>

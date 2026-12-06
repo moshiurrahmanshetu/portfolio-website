@@ -208,6 +208,7 @@ export default function Skills() {
             {[
               "TypeScript",
               "Tailwind CSS",
+              "Bootstrap",
               "REST APIs",
               "GraphQL",
               "Docker",

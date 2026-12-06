@@ -12,9 +12,9 @@ const personalInfo = [
 ];
 
 const stats = [
-  { icon: Code2, value: "20+", label: "Projects Completed" },
+  { icon: Code2, value: "30+", label: "Projects Completed" },
   { icon: Briefcase, value: "5+", label: "Years Experience" },
-  { icon: Users, value: "30+", label: "Happy Clients" },
+  { icon: Users, value: "45+", label: "Happy Clients" },
 ];
 
 export default function About() {

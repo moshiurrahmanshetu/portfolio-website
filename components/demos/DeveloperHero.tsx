@@ -263,7 +263,7 @@ export default function DeveloperHero() {
               className="absolute -right-4 bottom-1/4 bg-slate-800/90 backdrop-blur-sm border border-slate-700 rounded-lg p-3 shadow-xl"
             >
               <div className="text-xs text-slate-400">Projects</div>
-              <div className="text-lg font-bold text-amber-400">50+</div>
+              <div className="text-lg font-bold text-amber-400">30+</div>
             </motion.div>
           </motion.div>
         </div>

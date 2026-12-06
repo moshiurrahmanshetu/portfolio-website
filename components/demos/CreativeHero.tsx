@@ -115,7 +115,7 @@ export default function CreativeHero() {
               transition={{ delay: 0.5 }}
               className="mt-10 flex flex-wrap gap-3"
             >
-              {["Laravel", "Next.js", "React", "Tailwind"].map((tech, i) => (
+              {["Laravel", "Next.js", "React", "Bootstrap", "Tailwind"].map((tech, i) => (
                 <motion.span
                   key={tech}
                   initial={{ opacity: 0, y: 10 }}
@@ -188,7 +188,7 @@ export default function CreativeHero() {
                 transition={{ delay: 1 }}
                 className="absolute -right-4 bottom-1/3 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-4"
               >
-                <div className="text-2xl font-bold text-white">50+</div>
+                <div className="text-2xl font-bold text-white">30+</div>
                 <div className="text-xs text-white/60">Projects</div>
               </motion.div>
             </div>

@@ -69,7 +69,7 @@ const experiences = [
       "Worked closely with founders to rapidly iterate based on user feedback",
       "Gained expertise in rapid prototyping and lean development methodologies",
     ],
-    technologies: ["PHP", "Laravel", "Vue.js", "MySQL", "Tailwind"],
+    technologies: ["PHP", "Laravel", "Vue.js", "MySQL", "Bootstrap", "Tailwind"],
     link: "#",
   },
   {
