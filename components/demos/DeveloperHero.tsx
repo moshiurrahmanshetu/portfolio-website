@@ -134,7 +134,7 @@ export default function DeveloperHero() {
             {/* Name */}
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight mb-4 font-mono">
               <span className="text-slate-400">&lt;</span>
-              <span className="text-amber-400">Alex</span>
+              <span className="text-amber-400">Moshiur</span>
               <span className="text-slate-400"> /&gt;</span>
             </h1>
 
