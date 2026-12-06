@@ -6,7 +6,7 @@ import { fadeInUp, staggerContainer } from "@/lib/animations";
 
 const personalInfo = [
   { icon: User, label: "Name", value: "Moshiur Rahman" },
-  { icon: Mail, label: "Email", value: "shetumoshiurrahman@gmail.com" },
+  { icon: Mail, label: "Email", value: "mailto:shetumoshiurrahman@gmail.com" },
   { icon: MapPin, label: "Location", value: " Dhaka, Bangladesh" },
   { icon: Calendar, label: "Experience", value: "5+ Years" },
 ];
