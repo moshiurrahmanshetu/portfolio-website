@@ -101,7 +101,7 @@ export const projects: Project[] = [
   {
     id: 3,
     slug: "payvid-learning-management-system",
-    title: "Payvid - Learning Management System",
+    title: "Learning Management System",
     shortDescription:
       "An online learning platform featuring course catalogs, instructor profiles, categorized learning programs, course pricing, and student learning workflows.",
     fullDescription:
