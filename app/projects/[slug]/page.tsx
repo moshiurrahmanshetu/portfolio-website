@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import { 
   ArrowLeft, 
@@ -91,16 +92,16 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
             </a>
           </div>
 
-          {/* Main Image */}
-          <div className="relative aspect-video rounded-2xl overflow-hidden bg-muted mb-8">
-            <div
-              className="absolute inset-0 flex items-center justify-center"
-              style={{
-                background: `linear-gradient(to bottom right, hsl(var(--primary) / 0.2), hsl(var(--secondary) / 0.2))`
-              }}
-            >
-              <span className="text-6xl opacity-50">💼</span>
-            </div>
+          {/* Main Project Image */}
+          <div className="relative aspect-video rounded-2xl overflow-hidden bg-muted mb-8 border border-border">
+            <Image
+              src={project.image}
+              alt={`${project.title} preview`}
+              fill
+              priority
+              sizes="(max-width: 768px) 100vw, 1200px"
+              className="object-cover hover:scale-105 transition-transform duration-500"
+            />
           </div>
 
           {/* Project Info Grid */}
@@ -171,24 +172,27 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                 </p>
               </div>
 
-              {/* Gallery */}
-              <div>
-                <h2 className="text-2xl font-bold mb-4">Project Gallery</h2>
-                <div className="grid sm:grid-cols-2 gap-4">
-                  {project.gallery.map((image, index) => (
-                    <div
-                      key={index}
-                      className="relative aspect-video rounded-xl overflow-hidden bg-muted border border-border hover:scale-[1.02] hover:border-primary/30 transition-all duration-300"
-                    >
-                      <div className="absolute inset-0 bg-gradient-to-br from-primary/10 to-secondary/10 flex items-center justify-center">
-                        <span className="text-4xl opacity-50">
-                          {index === 0 ? "🖥️" : index === 1 ? "📱" : "⚡"}
-                        </span>
+              {/* Project Gallery */}
+                <div>
+                  <h2 className="text-2xl font-bold mb-4">Project Gallery</h2>
+
+                  <div className="grid sm:grid-cols-2 gap-4">
+                    {project.gallery.map((image, index) => (
+                      <div
+                        key={index}
+                        className="relative aspect-video rounded-xl overflow-hidden bg-muted border border-border hover:border-primary/30 transition-all duration-300"
+                      >
+                        <Image
+                          src={image}
+                          alt={`${project.title} screenshot ${index + 1}`}
+                          fill
+                          sizes="(max-width: 640px) 100vw, 50vw"
+                          className="object-cover hover:scale-105 transition-transform duration-500"
+                        />
                       </div>
-                    </div>
-                  ))}
+                    ))}
+                  </div>
                 </div>
-              </div>
             </div>
 
             {/* Sidebar */}
