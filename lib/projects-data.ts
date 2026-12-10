@@ -314,40 +314,6 @@ export const projects: Project[] = [
 
   {
     id: 9,
-    slug: "sretti-training-institute",
-    title: "SRETTI - Research & Technical Training Institute",
-    shortDescription:
-      "A professional training institute website presenting caregiver training, certification programs, institutional information, and career development opportunities.",
-    fullDescription:
-      "SRETTI is an institutional website for Shomman Research and Technical Training Institute. The platform presents its mission, vision, training objectives, and caregiver development initiatives. It highlights training and certification information, caregiver-related services, and opportunities to develop skilled human resources for local and international employment. The website supports both Bangla and English content.",
-    image: "/img/sretti.jpg",
-    gallery: [
-      "/img/sretti.jpg",
-      "/img/sretti-2.jpg",
-      "/img/sretti-3.jpg"
-    ],
-    tech: ["HTML5", "CSS3", "JavaScript", "Responsive Web Design"],
-    category: "Web Development",
-    liveUrl: "https://sretti.org/",
-    githubUrl: "",
-    features: [
-      "Institutional profile and presentation",
-      "Mission, vision and objectives",
-      "Caregiver training information",
-      "Training and certification showcase",
-      "Caregiver service information",
-      "Bangla and English content",
-      "Responsive institutional layout"
-    ],
-    challenges:
-      "Presenting educational and professional training information in a clear, accessible format while supporting bilingual content and different service categories.",
-    duration: "—",
-    role: "Web Developer",
-    year: "—"
-  },
-
-  {
-    id: 10,
     slug: "zhong-you-textile",
     title: "Zhong You Textile - Corporate Website",
     shortDescription:
@@ -379,7 +345,42 @@ export const projects: Project[] = [
     duration: "—",
     role: "Web Developer",
     year: "—"
+  },
+  
+  {
+    id: 10,
+    slug: "sretti-training-institute",
+    title: "SRETTI - Research & Technical Training Institute",
+    shortDescription:
+      "A professional training institute website presenting caregiver training, certification programs, institutional information, and career development opportunities.",
+    fullDescription:
+      "SRETTI is an institutional website for Shomman Research and Technical Training Institute. The platform presents its mission, vision, training objectives, and caregiver development initiatives. It highlights training and certification information, caregiver-related services, and opportunities to develop skilled human resources for local and international employment. The website supports both Bangla and English content.",
+    image: "/img/sretti.jpg",
+    gallery: [
+      "/img/sretti.jpg",
+      "/img/sretti-2.jpg",
+      "/img/sretti-3.jpg"
+    ],
+    tech: ["HTML5", "CSS3", "JavaScript", "Responsive Web Design"],
+    category: "Web Development",
+    liveUrl: "https://sretti.org/",
+    githubUrl: "",
+    features: [
+      "Institutional profile and presentation",
+      "Mission, vision and objectives",
+      "Caregiver training information",
+      "Training and certification showcase",
+      "Caregiver service information",
+      "Bangla and English content",
+      "Responsive institutional layout"
+    ],
+    challenges:
+      "Presenting educational and professional training information in a clear, accessible format while supporting bilingual content and different service categories.",
+    duration: "—",
+    role: "Web Developer",
+    year: "—"
   }
+
 ];
 
 export function getProjectBySlug(
